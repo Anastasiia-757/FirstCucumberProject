@@ -1,0 +1,48 @@
+
+@wrongPassword
+�[1mScenario Outline:[22m Login with correct email and wrong password [90m# file:///C:/QA/FirstCucumberProject/src/test/resources/features/login.feature:26[39m
+�  [32mвњ”[39m [32m[1mGiven [22mUser launches Chrome browser[39m                        [90m# com.ilCarro.stepDefinitions.HomePageSteps.launch_browser()[39m
+�  [32mвњ”[39m [32m[1mWhen [22mUser opens Home Page[39m                                 [90m# com.ilCarro.stepDefinitions.HomePageSteps.opens_HomePage()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser clicks on Login link[39m                             [90m# com.ilCarro.stepDefinitions.LoginSteps.clicks_on_Login_link()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser enters correct email and wrong password[39m          [90m# com.ilCarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)[39m
++      | email         | password        |
++      | grande@gm.com | grande12345678! |
+�  [32mвњ”[39m [32m[1mAnd [22mUser click on Yalla button[39m                            [90m# com.ilCarro.stepDefinitions.LoginSteps.click_on_Yalla_button()[39m
+�  [32mвњ”[39m [32m[1mThen [22mUser verifies Error message is displayed[39m             [90m# com.ilCarro.stepDefinitions.LoginSteps.verify_Error_message()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser quites browser[39m                                   [90m# com.ilCarro.stepDefinitions.HomePageSteps.quites_browser()[39m
+
+@wrongPassword
+�[1mScenario Outline:[22m Login with correct email and wrong password [90m# file:///C:/QA/FirstCucumberProject/src/test/resources/features/login.feature:27[39m
+�  [32mвњ”[39m [32m[1mGiven [22mUser launches Chrome browser[39m                        [90m# com.ilCarro.stepDefinitions.HomePageSteps.launch_browser()[39m
+�  [32mвњ”[39m [32m[1mWhen [22mUser opens Home Page[39m                                 [90m# com.ilCarro.stepDefinitions.HomePageSteps.opens_HomePage()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser clicks on Login link[39m                             [90m# com.ilCarro.stepDefinitions.LoginSteps.clicks_on_Login_link()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser enters correct email and wrong password[39m          [90m# com.ilCarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)[39m
++      | email         | password        |
++      | grande@gm.com | GRANDE12345678! |
+�  [32mвњ”[39m [32m[1mAnd [22mUser click on Yalla button[39m                            [90m# com.ilCarro.stepDefinitions.LoginSteps.click_on_Yalla_button()[39m
+�  [32mвњ”[39m [32m[1mThen [22mUser verifies Error message is displayed[39m             [90m# com.ilCarro.stepDefinitions.LoginSteps.verify_Error_message()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser quites browser[39m                                   [90m# com.ilCarro.stepDefinitions.HomePageSteps.quites_browser()[39m
+
+@wrongPassword
+�[1mScenario Outline:[22m Login with correct email and wrong password [90m# file:///C:/QA/FirstCucumberProject/src/test/resources/features/login.feature:28[39m
+�  [32mвњ”[39m [32m[1mGiven [22mUser launches Chrome browser[39m                        [90m# com.ilCarro.stepDefinitions.HomePageSteps.launch_browser()[39m
+�  [32mвњ”[39m [32m[1mWhen [22mUser opens Home Page[39m                                 [90m# com.ilCarro.stepDefinitions.HomePageSteps.opens_HomePage()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser clicks on Login link[39m                             [90m# com.ilCarro.stepDefinitions.LoginSteps.clicks_on_Login_link()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser enters correct email and wrong password[39m          [90m# com.ilCarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)[39m
++      | email         | password        |
+?      | grande@gm.com | РџРєС„С‚РІСѓ12345678! |
+�  [32mвњ”[39m [32m[1mAnd [22mUser click on Yalla button[39m                            [90m# com.ilCarro.stepDefinitions.LoginSteps.click_on_Yalla_button()[39m
+�  [32mвњ”[39m [32m[1mThen [22mUser verifies Error message is displayed[39m             [90m# com.ilCarro.stepDefinitions.LoginSteps.verify_Error_message()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser quites browser[39m                                   [90m# com.ilCarro.stepDefinitions.HomePageSteps.quites_browser()[39m
+
+@wrongPassword
+�[1mScenario Outline:[22m Login with correct email and wrong password [90m# file:///C:/QA/FirstCucumberProject/src/test/resources/features/login.feature:29[39m
+�  [32mвњ”[39m [32m[1mGiven [22mUser launches Chrome browser[39m                        [90m# com.ilCarro.stepDefinitions.HomePageSteps.launch_browser()[39m
+�  [32mвњ”[39m [32m[1mWhen [22mUser opens Home Page[39m                                 [90m# com.ilCarro.stepDefinitions.HomePageSteps.opens_HomePage()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser clicks on Login link[39m                             [90m# com.ilCarro.stepDefinitions.LoginSteps.clicks_on_Login_link()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser enters correct email and wrong password[39m          [90m# com.ilCarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)[39m
++      | email         | password        |
++      | grande@gm.com | Grande123456781 |
+�  [32mвњ”[39m [32m[1mAnd [22mUser click on Yalla button[39m                            [90m# com.ilCarro.stepDefinitions.LoginSteps.click_on_Yalla_button()[39m
+�  [32mвњ”[39m [32m[1mThen [22mUser verifies Error message is displayed[39m             [90m# com.ilCarro.stepDefinitions.LoginSteps.verify_Error_message()[39m
+�  [32mвњ”[39m [32m[1mAnd [22mUser quites browser[39m                                   [90m# com.ilCarro.stepDefinitions.HomePageSteps.quites_browser()[39m

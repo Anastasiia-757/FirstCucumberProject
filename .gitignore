@@ -1,0 +1,16 @@
+.gradle
+/gradle/
+
+*.idea
+*.iws
+*.iml
+*.ipr
+out/
+
+
+settings.gradle
+gradlew.bat
+/gradlew
+
+*.log
+*.png
